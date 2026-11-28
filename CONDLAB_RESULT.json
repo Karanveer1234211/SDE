@@ -1,0 +1,82 @@
+{
+ "tool": "condlab v1.0",
+ "made": "2026-11-28T22:18:17",
+ "declaration_sha256": "7684dee8b04fee82c1b4ac2fffa2ade9406baf47afcaa137c1caae1fb1d67c60",
+ "period": [
+  "2021-01-04",
+  "2026-09-22"
+ ],
+ "trades": {
+  "tree": 5071,
+  "hypothetical": 14346
+ },
+ "relations_tree_net": {
+  "DIRECT": 31,
+  "INVERSE": 29,
+  "measures": 211
+ },
+ "walk_forward": {
+  "test_trades": 4146,
+  "skipped": 1332,
+  "net_all": 1.1423818261966976,
+  "net_kept": 1.3942851019338778,
+  "gain": 0.2519032757371802,
+  "gain_lo": -0.05502356948192696,
+  "gain_hi": 0.5581224134536438,
+  "mae_all": -4.508623765190253,
+  "mae_kept": -4.674503668316959,
+  "random_mean_gain": 0.030161504925514563,
+  "random_p": 0.004,
+  "first_test_year": 2022
+ },
+ "walk_forward_book": {
+  "frozen": {
+   "a_year": 91.68540261806844,
+   "fall": 29.791121869121007,
+   "trades": 1362.4
+  },
+  "rules": {
+   "a_year": 58.20936438179099,
+   "fall": 34.574204993805196,
+   "trades": 1006.2,
+   "daily_diff_bp": -7.7516804281066545,
+   "diff_lo": -14.138858752455784,
+   "diff_hi": -1.410878819699486
+  },
+  "random": {
+   "draws": 100,
+   "a_year_median": 65.14770021486515,
+   "fall_median": 32.15618300328094,
+   "share_random_a_year_at_least": 0.74,
+   "share_random_fall_at_most": 0.7
+  }
+ },
+ "frozen_whole_window": {
+  "a_year": 95.79091304653521,
+  "fall": 29.79112186912103,
+  "trades": 1654.6
+ },
+ "data": {
+  "missing_indices": [],
+  "index_open_usable": {
+   "NIFTYSMLCAP250": true
+  },
+  "sectors_found": [
+   "NIFTYBANK",
+   "NIFTYAUTO",
+   "NIFTYFMCG",
+   "NIFTYIT",
+   "NIFTYMETAL",
+   "NIFTYPHARMA",
+   "NIFTYREALTY",
+   "NIFTYENERGY",
+   "NIFTYPSUBANK",
+   "NIFTYFINSERVICE",
+   "NIFTYMEDIA",
+   "NIFTYCONSUMPTION",
+   "NIFTYINFRA"
+  ],
+  "breadth_stocks": 2495
+ },
+ "sha256": "3fb174357c965167046726c02cb28d4840df255a580288aa027cec3fd9616c0f"
+}

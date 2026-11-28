@@ -1,0 +1,202 @@
+{
+ "tool": "ideaslab v1.0",
+ "made": "2026-11-29T00:50:55",
+ "declaration_sha256": "f5174897da8f8e225e53a05dbd559dd31f9d62bd4ac6a733eac54b4d57df1c52",
+ "draws": 100,
+ "declared_draws": 100,
+ "window": [
+  "2021-01-07",
+  "2026-09-22"
+ ],
+ "frozen": {
+  "a_year": 95.79091304653518,
+  "fall": 29.791121869121014,
+  "net": 1.5498493654316343,
+  "dip": -4.673056529905458
+ },
+ "variants": {
+  "V01": {
+   "diff_bp": -0.3689482924638832,
+   "diff_lo": -5.192405860091379,
+   "diff_hi": 4.304834732121012,
+   "net": 1.5327143323484567,
+   "dip": -4.746400570651755,
+   "fall": 41.42740384665952,
+   "a_year": 93.95881544622303,
+   "beats_random": 0.59,
+   "verdict": "NO"
+  },
+  "V02a": {
+   "diff_bp": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "net": null,
+   "dip": null,
+   "fall": null,
+   "a_year": null,
+   "beats_random": null,
+   "verdict": "not run: no results calendar (run: python ideaslab.py calendar ...)"
+  },
+  "V02b": {
+   "diff_bp": null,
+   "diff_lo": null,
+   "diff_hi": null,
+   "net": null,
+   "dip": null,
+   "fall": null,
+   "a_year": null,
+   "beats_random": null,
+   "verdict": "not run: no results calendar (run: python ideaslab.py calendar ...)"
+  },
+  "V03": {
+   "diff_bp": -1.5558299654810408,
+   "diff_lo": -6.017813317356403,
+   "diff_hi": 2.9842549341309734,
+   "net": 1.4679377919794512,
+   "dip": -4.778293565261046,
+   "fall": 42.68637745035344,
+   "a_year": 88.33383228702702,
+   "beats_random": 0.55,
+   "verdict": "NO"
+  },
+  "V04a": {
+   "diff_bp": -5.478046763283679,
+   "diff_lo": -12.820505599027431,
+   "diff_hi": 2.292283404039275,
+   "net": 1.2054988838922251,
+   "dip": -4.619301202250973,
+   "fall": 25.436619016247768,
+   "a_year": 70.97527881656143,
+   "beats_random": 0.42,
+   "verdict": "NO"
+  },
+  "V04b": {
+   "diff_bp": -7.727504073811717,
+   "diff_lo": -13.306345988761798,
+   "diff_hi": -2.531071266986729,
+   "net": 1.1286599137647135,
+   "dip": -4.6941041360752935,
+   "fall": 30.761176970127423,
+   "a_year": 61.68168860635702,
+   "beats_random": 0.01,
+   "verdict": "NO"
+  },
+  "V05": {
+   "diff_bp": -6.768461640594185,
+   "diff_lo": -11.648592471899873,
+   "diff_hi": -2.3101517120050223,
+   "net": 1.2082003114425424,
+   "dip": -4.85972773883337,
+   "fall": 35.45903309176304,
+   "a_year": 65.61292823880407,
+   "beats_random": 0.03,
+   "verdict": "NO"
+  },
+  "V06": {
+   "diff_bp": 0.10946900514119118,
+   "diff_lo": -5.932302130909338,
+   "diff_hi": 5.973923226916573,
+   "net": 1.7493258159223952,
+   "dip": -5.08156538226226,
+   "fall": 38.47778312028063,
+   "a_year": 96.360225241872,
+   "beats_random": 0.96,
+   "verdict": "NO"
+  },
+  "V07": {
+   "diff_bp": -3.33710870438828,
+   "diff_lo": -7.704780251638645,
+   "diff_hi": 1.2130506435828958,
+   "net": 1.497782813693047,
+   "dip": -4.703367617818828,
+   "fall": 26.925009853091275,
+   "a_year": 80.2675638189522,
+   "beats_random": 0.91,
+   "verdict": "NO"
+  },
+  "V08": {
+   "diff_bp": -2.410906431877683,
+   "diff_lo": -6.328067143011339,
+   "diff_hi": 1.6649824297434817,
+   "net": 1.430714889524494,
+   "dip": -4.585315358925579,
+   "fall": 28.11282797424331,
+   "a_year": 84.44020328379975,
+   "beats_random": 0.34,
+   "verdict": "NO"
+  },
+  "V09": {
+   "diff_bp": -1.3386979414697606,
+   "diff_lo": -5.854954026814919,
+   "diff_hi": 3.043664566189308,
+   "net": 1.3802882252649626,
+   "dip": -4.660769812848219,
+   "fall": 40.329483737631634,
+   "a_year": 89.39358030758888,
+   "beats_random": 0.92,
+   "verdict": "NO"
+  },
+  "V10": {
+   "diff_bp": -0.3936003856309317,
+   "diff_lo": -0.856957240117034,
+   "diff_hi": 0.05654072041007199,
+   "net": 1.5498493654316343,
+   "dip": -4.673056529905458,
+   "fall": 29.763125431241143,
+   "a_year": 93.8908189685573,
+   "beats_random": 0.53,
+   "verdict": "NO"
+  },
+  "V11a": {
+   "diff_bp": -2.122521762304241,
+   "diff_lo": -6.78203705787485,
+   "diff_hi": 2.187778204560984,
+   "net": 1.446285573206195,
+   "dip": -4.781299815221721,
+   "fall": 40.9649675124811,
+   "a_year": 85.7158610143,
+   "beats_random": 0.17,
+   "verdict": "NO"
+  },
+  "V11b": {
+   "diff_bp": -4.694091904076039,
+   "diff_lo": -10.795904749706992,
+   "diff_hi": 1.103864222219219,
+   "net": 1.4804985920931777,
+   "dip": -5.134333360151355,
+   "fall": 32.495817205020856,
+   "a_year": 74.36960223126718,
+   "beats_random": 0.41,
+   "verdict": "NO"
+  },
+  "V12": {
+   "diff_bp": -9.246021419577017,
+   "diff_lo": -13.587371716068064,
+   "diff_hi": -5.467315058422672,
+   "net": 1.050351007463774,
+   "dip": -4.823567457586928,
+   "fall": 32.9855445848115,
+   "a_year": 55.942672946659016,
+   "beats_random": 0.0,
+   "verdict": "NO"
+  }
+ },
+ "spa": {
+  "variants": 13,
+  "best": "V06",
+  "best_mean_bp": 0.109469005141192,
+  "p_spa": 0.985,
+  "p_rc": 0.995
+ },
+ "checks": {
+  "this book vs setuplab's tree_plan and tree_sim (frozen trees, 5 start days)": "D tree: trades same, values within 1.4e-13; ENS tree: trades same, values within 1.4e-13",
+  "the frozen tree vs TREE.json's history": "REPRODUCES (D tree +117.44% a year, worst fall 24.11%)",
+  "picks": "27285 engine picks of D and ENS ranks 1-10 (21940 distinct), 8154 of them ranks 1-3; 0 distinct dropped (prices not matched: none)",
+  "identity": "the tree on ranks 1-10 and the room books reproduce the frozen trades (same) and the frozen account (largest daily difference 2.7e-16)",
+  "calendar": "C:\\QuantData\\ideaslab\\calendar\\calendar.parquet: 0 rows, 0 results meetings",
+  "smallcap_3m": "1685 sessions (NIFTY SMLCAP 250_3m.parquet)",
+  "confirm_bars": "8392 of 8688 (stock, D1) pairs with usable first 30 minutes"
+ },
+ "minutes": 9.0,
+ "sha256": "812542715920cbadc69b0f786a0e8ada0fcdd56a8943f4ba0e03c4101ef179aa"
+}
